@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="one" placeholder="请输入第一个数">
+    <br>
+    <input type="text" id="two" placeholder="请输入第二个数">
+    <br>
+    <button>+</button>
+    <button>-</button>
+    <button>*</button>
+    <button>/</button>
+    <br>
+    <div>结果：<span id="result">0</span></div>
+    <script>
+        var oneinput=document.getElementById('one');
+        var twoinput=document.getElementById('two');
+        var resultall=document.getElementById('result');
+        var choice=document.getElementsByTagName('button');
+        for(var i=0;i<choice.length;i++)
+        {
+            choice[i].onclick=function(){
+                var num1=Number(oneinput.value);
+                var num2=Number(twoinput.value);
+                var result=0;
+                switch(this.innerText)
+                {
+                    case '+':result=num1+num2;break;
+                    case '-':result=num1-num2;break;
+                    case '*':result=num1*num2;break;
+                    case '/':
+                        result=num1===0?'除数不能为0':num1/num2;break;
+                }
+                resultall.innerText=result;
+            }
+        }
+    </script>
+</body>
+</html>

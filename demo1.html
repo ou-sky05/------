@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>图片切换</title>
+    <style>
+    img{
+        width:15%;
+        height:100px;
+    }
+    </style>
+</head>
+<body>
+    <div class="class1">
+        <img src="picture.jpeg" alt="">
+    </div>
+    <script>
+        var a1=document.getElementsByTagName('img')[0]
+        var a2='picture.jpeg'
+        var a3='picture1.jpg'
+        let b=true
+        a1 .onclick=function(){
+           if(b)
+           a1.src=a3;
+         else a1.src=a2;
+         b=!b;
+        }
+    </script>
+</body>
+</html>
